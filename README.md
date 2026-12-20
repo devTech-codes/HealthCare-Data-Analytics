@@ -164,7 +164,7 @@ The Power BI dashboard includes KPI cards (Total Patients, Average Age, Average 
 
 **Final Dashboard**
 
-(https://github.com/devTech-codes/HealthCare-Data-Analytics/blob/main/screenshots/Healthcare%20Analysis%20Dashboard_3.png)
+![Dashboard Page 1](https://github.com/devTech-codes/HealthCare-Data-Analytics/blob/main/screenshots/Healthcare%20Analysis%20Dashboard_3.png)
 
 
 📁 Power BI file:[`powerbi/healthcare_dashboard.pbix`](https://github.com/devTech-codes/HealthCare-Data-Analytics/blob/main/powerbi/healthcare_dashboard.pbix)
