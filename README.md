@@ -243,7 +243,7 @@ The main finding is that this dataset is very balanced: conditions, insurance pr
 
 ## 🙋 About Me
 
-**[Your Name]**: Fresher Data Analyst  
+**Ekta Ade**: Data Analyst  
 📧 [ektaade407@gmail.com](mailto:ektaade407@gmail.com) | 💼 [LinkedIn](https://www.linkedin.com/in/ektaade27/) | 🐙 [GitHub](https://github.com/devTech-codes/)
 
 ⭐ If you found this project useful, feel free to star the repository!
